@@ -129,3 +129,9 @@ Now let's try building or running the project again. You can use some of the fla
 This setting overrides user configuration and also ensures everyone compiles with the same compiler.
 
 >For a full list of available compilers, take a look at Supported Compilers.
+
+# Where To Go From Here
+* Try replacing your `main.c` file with the C++ alternative. (Don't forget to change the extension, too)
+* Pass the `--help` flag to Maid.
+* Make a small program!
+* Read some more pages from this wiki 😃
