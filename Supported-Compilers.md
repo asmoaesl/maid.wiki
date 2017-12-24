@@ -2,5 +2,5 @@ These compilers can be used to build your projects. You must enter their names e
 
 >More compilers will be supported in the future.
 
-* GNU (gcc and g++) (default compiler)
-* Clang (clang and clang++)
+* GNU (`gcc` and `g++`) (default compiler)
+* Clang (`clang` and `clang++`)
