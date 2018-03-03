@@ -1,7 +1,7 @@
 # What is Maid?
-Maid is a *project manager* for C and C++ projects that makes working with dependencies a breeze, and simplifies building and working with the projects created using it.
+Maid is a *project manager* for C and C++ projects that make working with dependencies a breeze, and simplifies building and working with the projects created using it.
 
-If you've ever worked with a C or C++ project without an IDE, you know what using a build tools and scripts, or even compiling manually, is like. It can be a lot of trouble, especially if you're new to programming. The idea is to remove the trouble of dealing with things like build scripts or requiring an IDE.
+If you've ever worked with a C or C++ project without an IDE, you know what using build tools and scripts, or even compiling manually, is like. It can be a lot of trouble, especially if you're new to programming. The idea is to remove the trouble of dealing with things like build scripts or requiring an IDE.
 
 Another generally confusing experience is using a dependency for the first time. This experience can be multiplied by not using a build tool or an IDE, and just compiling on the command line. Maid wants to make working with dependencies easy, so you can write code, not stare at red text!
 
@@ -15,7 +15,7 @@ PS C:\Users\maid\Documents\Projects> maid new hello_maid
 The above line created a new folder in your current directory. (I was in `C:\Users\maid\Documents\Projects`, and it created the folder at `C:\Users\maid\Documents\Projects\hello_maid`)
 
 Now we need to navigate to the project folder to be able to run Maid commands in it:
->Non-Windows users need forward slashes "/", instead of backslashes "\".
+>Non-Windows users need forward slashes "/", instead of backslashes "\\".
 ```powershell
 PS C:\Users\maid\Documents\Projects> cd .\hello_maid\
 PS C:\Users\maid\Documents\Projects\hello_maid>
@@ -30,7 +30,7 @@ Try the following command at the root of your project:
 ```powershell
 PS C:\Users\maid\Documents\Projects\hello_maid> maid build
 ```
-It should generate some messages like the following if your computer is setup properly, and has [minGW](https://sourceforge.net/projects/mingw/files/) on Windows, or gcc on Linux, installed.
+It should generate some messages like the following if your computer is setup properly, and has [minGW](https://sourceforge.net/projects/mingw/files/) on Windows, or GCC on Linux, installed.
 ```
 Compiling hello_maid v0.1.0 with GNU
 Finished debug [unoptimized]
@@ -48,7 +48,7 @@ A happy program prints a happy message!
 ```
 Hello, world!
 ```
-And again, we could have done all of that with just *two words*, because laziness!
+And again, we could have done all of that with just *two words*, because of laziness!
 ```powershell
 PS C:\Users\maid\Documents\Projects\hello_maid> maid run
         Compiling hello_maid v0.1.0 with GNU
@@ -68,10 +68,10 @@ gcc ./source/main.c -o ./target/debug/hello_maid.exe -w -D PACKAGE_NAME="hello_m
 ```
 >TIP: You can see available options and flags for any subcommand by passing `--help` or `-h`. Example: `maid build -h`.
 
-The first line of output is the whole command Maid is passing to our compiler. It contains information like our project's name, version, and even whether we're compiling in *debug* or *release* mode.
+The first line of output is the whole command Maid is passing to our compiler. It contains information about our project's name, version, and even whether we're compiling in *debug* or *release* mode.
 
 ## Building With The Release Configuration
-When you have a finished product, or you are about to let others run it, its a good idea to optimize it. We can tell the compiler to optimize our code with its optimization flags and options.
+When you have a finished product, or you are about to let others run it, it's a good idea to optimize it. We can tell the compiler to optimize our code with its optimization flags and options.
 
 Of course, since we've got Maid, we don't need to deal with compiler flags and options, because it ensures they stay the same between compilers.
 
@@ -88,7 +88,7 @@ Finished debug [unoptimized]
 ```powershell
 Finished release [optimized]
 ```
-Optimizations remove unnecessary code and do a literal hundreds of other things. It's not required, as some software is compiled without them, but it sure can help speed up the execution of a program.
+Optimizations remove unnecessary code and do literal hundreds of other things. It's not required, as some software is compiled without them, but it sure can help speed up the execution of a program.
 
 If we switch on the `verbose` flag again, but now also with the `release` flag, we'll see a differing command that Maid is producing for us:
 ```powershell
